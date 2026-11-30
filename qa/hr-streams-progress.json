@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedOn": "2026-11-27",
+  "updatedOn": "2026-11-30",
   "repository": "nbnayak88/PlayLab-108",
   "branch": "main",
   "currentStream": "HR01",
@@ -288,6 +288,15 @@
         "next": "Persist model regression tests, integrate crossword UI and dispatch without enabling until validated",
         "releaseCertified": 0
       }
+    },
+    "crosswordReview20261130": {
+      "commit": "611af631e8c67e50c36c5d1de8b0004832684b48",
+      "passed": 15,
+      "failed": 0,
+      "environment": "V8 with require/assert adapters; native Node not executed",
+      "ci": "not verified; connector filters PR runs",
+      "browser": "not-run",
+      "SME": "pending"
     }
   },
   "summary": {
@@ -523,7 +532,8 @@
       "verifiedChecks": [
         "2026-11-25-registry-and-shared-word-fallback-inspected",
         "2026-11-26 crossword model: 10 V8 assertions passed against HR01 pack",
-        "2026-11-27: 10 crossword model assertions rerun in V8; 10 passed, 0 failed; persistent Node test and CI step committed"
+        "2026-11-27: 10 crossword model assertions rerun in V8; 10 passed, 0 failed; persistent Node test and CI step committed",
+        "2026-11-30: 15 crossword assertions passed using V8 require/assert adapters; added duplicate ID, negative coordinates, same-direction overlap, clearing and malformed pack checks"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -534,7 +544,7 @@
         "crossword UI and dispatch not integrated; native CI/browser/SME pending"
       ],
       "lastImplementationCommit": "a0b99b79628381b35430eb0cd953fc1ea14a6c08",
-      "testCommit": "79c623f3ce32559fb2d1fa2c19ab4685d17e990c",
+      "testCommit": "611af631e8c67e50c36c5d1de8b0004832684b48",
       "workflowCommit": "53a12c452b213f54c56423f9a9590b04bc1b6170"
     },
     {
@@ -1740,24 +1750,23 @@
     }
   ],
   "lastRun": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "stream": "HR01",
     "changes": [
       {
         "gameId": "PL108-010",
-        "testCommit": "79c623f3ce32559fb2d1fa2c19ab4685d17e990c",
-        "workflowCommit": "53a12c452b213f54c56423f9a9590b04bc1b6170"
+        "testCommit": "611af631e8c67e50c36c5d1de8b0004832684b48"
       }
     ],
     "tests": {
-      "V8ModelAssertions": "10 passed, 0 failed",
+      "V8ModelAssertions": "15 passed, 0 failed",
       "nativeNode": "not-run",
       "githubActions": "not-verified",
       "browser": "not-run",
       "SME": "pending",
-      "CTA": "source present 3 times; live not tested"
+      "CTA": "not retested"
     },
-    "next": "Integrate crossword UI and dispatch, verify native CI and browser before certification",
+    "next": "Integrate crossword UI and dispatch; verify native CI and browser; continue HR01 audit",
     "releaseCertified": 0
   }
 }
