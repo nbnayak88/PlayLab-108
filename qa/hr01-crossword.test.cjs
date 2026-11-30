@@ -15,3 +15,8 @@ check("completion",()=>{for(const e of pack.entries) [...e.answer].forEach((c,k)
 check("reset",()=>{puzzle.reset();return puzzle.check().correct===0&&!puzzle.check().complete;});
 check("disconnected",()=>rejects(()=>create([pack.entries[0],{...pack.entries[1],row:20}])));
 check("conflicting crossing",()=>rejects(()=>create([pack.entries[0],{...pack.entries[1],answer:"XERSON"}])));
+check("duplicate clue ID",()=>rejects(()=>create([pack.entries[0],{...pack.entries[1],id:pack.entries[0].id}])));
+check("negative coordinate",()=>rejects(()=>create([{...pack.entries[0],row:-1},pack.entries[1]])));
+check("same-direction overlap",()=>rejects(()=>create([pack.entries[0],{...pack.entries[0],id:"overlap"}])));
+check("clear entered letter",()=>{puzzle.set("0,0","P");return puzzle.set("0,0","")&&puzzle.check().correct===0;});
+check("malformed pack",()=>rejects(()=>create(null))&&rejects(()=>create([])));
