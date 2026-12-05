@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedOn": "2026-11-30",
+  "updatedOn": "2026-12-05",
   "repository": "nbnayak88/PlayLab-108",
   "branch": "main",
   "currentStream": "HR01",
@@ -13,7 +13,7 @@
     "ctaPresentInIndex": true,
     "workflowReferencesStaticQA": true,
     "localTestExecution": "Native Node blocked by DNS; existing static test source executed successfully with in-memory V8 adapters on 2026-11-25",
-    "githubActionsRun": "Previous Pages-only success verified; dedicated HR01 Node workflow added 2026-11-23, execution status pending",
+    "githubActionsRun": "Historical native Node QA run 46342511130 verified successful on 2026-12-05; static and crossword model suites passed.",
     "browserGameplay": "not-run",
     "subjectExpertValidation": "pending",
     "lastChange": {
@@ -297,6 +297,45 @@
       "ci": "not verified; connector filters PR runs",
       "browser": "not-run",
       "SME": "pending"
+    },
+    "ciReview20261205": {
+      "stream": "HR01",
+      "gameIds": [
+        "PL108-001",
+        "PL108-002",
+        "PL108-003",
+        "PL108-004",
+        "PL108-005",
+        "PL108-006",
+        "PL108-007",
+        "PL108-008",
+        "PL108-009",
+        "PL108-010"
+      ],
+      "runId": 46342511130,
+      "jobId": 141597213019,
+      "verifiedChecks": [
+        {
+          "name": "Run HR01 Batch 01 static regression tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run HR01 crossword model regression tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        }
+      ],
+      "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+      "freshExecution": false,
+      "blockers": [
+        "browser gameplay pending",
+        "SME validation pending",
+        "crossword UI integration pending",
+        "live CTA not verified"
+      ]
     }
   },
   "summary": {
@@ -318,7 +357,8 @@
         "rapid-fire-duplicate-finish-guard-source-inspected",
         "rapid-fire-continue-regression-assertion-added",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -328,10 +368,14 @@
         "business-SME-review-pending",
         "static-tests-not-executed-locally",
         "timer-browser-behavior-not-tested",
-        "rapid-fire-double-click-browser-test-pending",
-        "dedicated-node-ci-execution-pending"
+        "rapid-fire-double-click-browser-test-pending"
       ],
-      "lastImplementationCommit": "c93236f1f60f31a5926556fb845701c001d8330f"
+      "lastImplementationCommit": "c93236f1f60f31a5926556fb845701c001d8330f",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-002",
@@ -343,7 +387,8 @@
         "hr01-engine-dispatch-precedence-source-inspected",
         "reusable-engine-domain-neutral-feedback-source-inspected",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -351,10 +396,14 @@
       "blockers": [
         "browser-gameplay-not-executed",
         "business-SME-review-pending",
-        "static-tests-not-executed-locally",
-        "dedicated-node-ci-execution-pending"
+        "static-tests-not-executed-locally"
       ],
-      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db"
+      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-003",
@@ -366,7 +415,8 @@
         "hr01-engine-dispatch-precedence-source-inspected",
         "reusable-engine-domain-neutral-feedback-source-inspected",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -374,10 +424,14 @@
       "blockers": [
         "browser-gameplay-not-executed",
         "business-SME-review-pending",
-        "static-tests-not-executed-locally",
-        "dedicated-node-ci-execution-pending"
+        "static-tests-not-executed-locally"
       ],
-      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db"
+      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-004",
@@ -389,7 +443,8 @@
         "hr01-engine-dispatch-precedence-source-inspected",
         "reusable-engine-domain-neutral-feedback-source-inspected",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -397,10 +452,14 @@
       "blockers": [
         "browser-gameplay-not-executed",
         "business-SME-review-pending",
-        "static-tests-not-executed-locally",
-        "dedicated-node-ci-execution-pending"
+        "static-tests-not-executed-locally"
       ],
-      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db"
+      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-005",
@@ -413,7 +472,8 @@
         "hr01-engine-dispatch-precedence-source-inspected",
         "reusable-engine-domain-neutral-feedback-source-inspected",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -421,10 +481,14 @@
       "blockers": [
         "browser-gameplay-not-executed",
         "business-SME-review-pending",
-        "static-tests-not-executed-locally",
-        "dedicated-node-ci-execution-pending"
+        "static-tests-not-executed-locally"
       ],
-      "lastImplementationCommit": "e1dcfaea4e93c8292badb4411273b1b50e17654b"
+      "lastImplementationCommit": "e1dcfaea4e93c8292badb4411273b1b50e17654b",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-006",
@@ -436,7 +500,8 @@
         "hr01-engine-dispatch-precedence-source-inspected",
         "reusable-engine-domain-neutral-feedback-source-inspected",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -444,10 +509,14 @@
       "blockers": [
         "browser-gameplay-not-executed",
         "business-SME-review-pending",
-        "static-tests-not-executed-locally",
-        "dedicated-node-ci-execution-pending"
+        "static-tests-not-executed-locally"
       ],
-      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db"
+      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-007",
@@ -460,7 +529,8 @@
         "hr01-engine-dispatch-precedence-source-inspected",
         "reusable-engine-domain-neutral-feedback-source-inspected",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -469,10 +539,14 @@
         "browser-gameplay-not-executed",
         "business-SME-review-pending",
         "static-tests-not-executed-locally",
-        "dynamic-gameplay-tests-not-executed",
-        "dedicated-node-ci-execution-pending"
+        "dynamic-gameplay-tests-not-executed"
       ],
-      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db"
+      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-008",
@@ -486,7 +560,8 @@
         "hr01-engine-dispatch-precedence-source-inspected",
         "reusable-engine-domain-neutral-feedback-source-inspected",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -495,10 +570,14 @@
         "browser-gameplay-not-executed",
         "business-SME-review-pending",
         "static-tests-not-executed-locally",
-        "gameplay-execution-and-browser-validation-pending",
-        "dedicated-node-ci-execution-pending"
+        "gameplay-execution-and-browser-validation-pending"
       ],
-      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db"
+      "lastImplementationCommit": "0aebb1bc98e763571b472be2ff432cad38f772db",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-009",
@@ -512,7 +591,8 @@
         "hr01-engine-dispatch-precedence-source-inspected",
         "reusable-engine-domain-neutral-feedback-source-inspected",
         "2026-11-24-content-contract-assertions-passed",
-        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass"
+        "2026-11-25-existing-static-test-source-executed-with-v8-adapters-pass",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -521,10 +601,14 @@
         "browser-gameplay-not-executed",
         "business-SME-review-pending",
         "static-tests-not-executed-locally",
-        "boss-risk-recovery-dynamic-tests-not-executed",
-        "dedicated-node-ci-execution-pending"
+        "boss-risk-recovery-dynamic-tests-not-executed"
       ],
-      "lastImplementationCommit": "9a606deba1f76486fea93936490d2a54352b9162"
+      "lastImplementationCommit": "9a606deba1f76486fea93936490d2a54352b9162",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "static"
+      }
     },
     {
       "gameId": "PL108-010",
@@ -533,7 +617,8 @@
         "2026-11-25-registry-and-shared-word-fallback-inspected",
         "2026-11-26 crossword model: 10 V8 assertions passed against HR01 pack",
         "2026-11-27: 10 crossword model assertions rerun in V8; 10 passed, 0 failed; persistent Node test and CI step committed",
-        "2026-11-30: 15 crossword assertions passed using V8 require/assert adapters; added duplicate ID, negative coordinates, same-direction overlap, clearing and malformed pack checks"
+        "2026-11-30: 15 crossword assertions passed using V8 require/assert adapters; added duplicate ID, negative coordinates, same-direction overlap, clearing and malformed pack checks",
+        "2026-12-05-historical-native-node-ci-suite-success-run-46342511130"
       ],
       "browser": "not-run",
       "subjectExpert": "pending",
@@ -541,11 +626,16 @@
       "blockers": [
         "placeholder-or-mechanics-fidelity-unverified",
         "distinct-word-arena-mechanics-not-implemented-in-inspected-fallback",
-        "crossword UI and dispatch not integrated; native CI/browser/SME pending"
+        "crossword UI and dispatch not integrated; browser/SME pending"
       ],
       "lastImplementationCommit": "a0b99b79628381b35430eb0cd953fc1ea14a6c08",
       "testCommit": "611af631e8c67e50c36c5d1de8b0004832684b48",
-      "workflowCommit": "53a12c452b213f54c56423f9a9590b04bc1b6170"
+      "workflowCommit": "53a12c452b213f54c56423f9a9590b04bc1b6170",
+      "ciEvidence": {
+        "runId": 46342511130,
+        "commit": "1f2805d36aed39e0bebe4ab1e1310094dc650710",
+        "scope": "model"
+      }
     },
     {
       "gameId": "PL108-011",
